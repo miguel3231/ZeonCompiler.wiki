@@ -58,7 +58,7 @@ Para instalar GCC en Windows será necesario instalar Cygwin para poder acceder 
 Una vez listo para instalar la máquina virtual hay que descargarla del repo de github: [Github VM](https://github.com/Mod-VM/ModVM )
 Ya que tienes todo descargado, en Command prompt accedes a la carpeta donde lo descargaste y escribes lo siguiente: 
 `g++ conversion.cpp main.cpp -o yourbinaryname.exe`
-Siendo “yourbinayname” el nombre que quieres que tenga el ejecutable de la máquina virtual.
+Siendo “yourbinayname” el nombre de el ejecutable de la máquina virtual. Llame este archivo "Funcionaplox.exe"
 
 
 Finalmente, descarga el archivo .exe de ZeonCompiler en la misma carpeta que la maquina virtual ya compilada.
